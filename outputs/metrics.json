@@ -1,0 +1,18 @@
+{
+  "raw_rows": 541909,
+  "raw_duplicate_rows": 5268,
+  "clean_rows": 536641,
+  "cancellation_rows": 9251,
+  "missing_customer_rows": 135037,
+  "non_positive_quantity_rows": 10587,
+  "non_positive_price_rows": 2512,
+  "rfm_rows": 4338,
+  "positive_revenue": 8887208.894000001,
+  "unique_customers": 4338,
+  "reference_date": "2011-12-10",
+  "date_start": "2010-12-01",
+  "date_end": "2011-12-09",
+  "chosen_k": 2,
+  "best_silhouette": 0.4328265515350662,
+  "chosen_davies_bouldin": 0.8924990931024944
+}
